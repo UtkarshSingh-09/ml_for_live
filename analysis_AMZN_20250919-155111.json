@@ -1,0 +1,11 @@
+{
+    "stock_symbol": "AMZN",
+    "analysis_timestamp_utc": "2025-09-19T10:21:11.111060+00:00",
+    "price_change_percent": 0.19,
+    "retrieved_headlines": [
+        "Amazon.com, Inc. $AMZN Shares Bought by Dominguez Wealth Management Solutions Inc.",
+        "GOOGL, META, AMZN, ORCL Lead Analyst Stock Upgrades Surge",
+        "Greenfield Savings Bank Raises Stock Position in Amazon.com, Inc. $AMZN"
+    ],
+    "ai_explanation": "Error: Could not generate explanation. Details: 404 models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+}

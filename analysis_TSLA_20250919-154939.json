@@ -1,0 +1,11 @@
+{
+    "stock_symbol": "TSLA",
+    "analysis_timestamp_utc": "2025-09-19T10:19:39.463693+00:00",
+    "price_change_percent": -3.11,
+    "retrieved_headlines": [
+        "Tesla (NASDAQ:TSLA) Trading 1% Higher After Analyst Upgrade",
+        "Tesla (NASDAQ:TSLA) Stock Price Expected to Rise, Dbs Bank Analyst Says",
+        "NBC Securities Inc. Sells 1,182 Shares of Tesla, Inc. $TSLA"
+    ],
+    "ai_explanation": "Error: Could not generate explanation. Details: 404 models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+}

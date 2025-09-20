@@ -1,0 +1,11 @@
+{
+    "stock_symbol": "AAPL",
+    "analysis_timestamp_utc": "2025-09-19T10:20:01.896592+00:00",
+    "price_change_percent": -0.65,
+    "retrieved_headlines": [
+        "Apple Inc. $AAPL Holdings Lowered by Centurion Wealth Management LLC",
+        "Apple Inc. $AAPL Shares Sold by Aletheian Wealth Advisors LLC",
+        "Apple Inc. $AAPL is Capital Market Strategies LLC\u2019s 3rd Largest Position"
+    ],
+    "ai_explanation": "Error: Could not generate explanation. Details: 404 models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+}

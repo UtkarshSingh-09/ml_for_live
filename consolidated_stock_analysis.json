@@ -1,0 +1,92 @@
+[
+    {
+        "stock_symbol": "TSLA",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "TSLA has minor movement (0.28%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "AAPL",
+        "prediction": "BUY",
+        "confidence_score": 0.3,
+        "summary": "AAPL is trending up by 1.49%. Market suggests a buy."
+    },
+    {
+        "stock_symbol": "MSFT",
+        "prediction": "BUY",
+        "confidence_score": 0.27,
+        "summary": "MSFT is trending up by 1.33%. Market suggests a buy."
+    },
+    {
+        "stock_symbol": "GOOGL",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "GOOGL has minor movement (0.91%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "AMZN",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "AMZN has minor movement (-0.58%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "NVDA",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "NVDA has minor movement (0.35%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "META",
+        "prediction": "SELL",
+        "confidence_score": 0.21,
+        "summary": "META is trending down by -1.04%. Market suggests a sell."
+    },
+    {
+        "stock_symbol": "JPM",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "JPM has minor movement (1.00%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "V",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "V has minor movement (0.40%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "JNJ",
+        "prediction": "BUY",
+        "confidence_score": 0.3,
+        "summary": "JNJ is trending up by 1.52%. Market suggests a buy."
+    },
+    {
+        "stock_symbol": "WMT",
+        "prediction": "SELL",
+        "confidence_score": 0.24,
+        "summary": "WMT is trending down by -1.22%. Market suggests a sell."
+    },
+    {
+        "stock_symbol": "PG",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "PG has minor movement (-0.85%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "UNH",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "UNH has minor movement (0.07%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "HD",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "HD has minor movement (-0.31%). Market suggests holding."
+    },
+    {
+        "stock_symbol": "DIS",
+        "prediction": "HOLD",
+        "confidence_score": 0.5,
+        "summary": "DIS has minor movement (0.24%). Market suggests holding."
+    }
+]

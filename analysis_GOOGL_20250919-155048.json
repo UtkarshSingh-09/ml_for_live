@@ -1,0 +1,11 @@
+{
+    "stock_symbol": "GOOGL",
+    "analysis_timestamp_utc": "2025-09-19T10:20:48.300552+00:00",
+    "price_change_percent": -0.05,
+    "retrieved_headlines": [
+        "Fragasso Financial Advisors Inc Lowers Stock Holdings in Alphabet Inc. $GOOGL",
+        "Alphabet Inc. $GOOGL Shares Sold by Norman Fields Gottscho Capital Management LLC",
+        "Alphabet Inc. $GOOGL Shares Sold by Epiq Partners LLC"
+    ],
+    "ai_explanation": "Error: Could not generate explanation. Details: 404 models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+}

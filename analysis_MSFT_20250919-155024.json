@@ -1,0 +1,11 @@
+{
+    "stock_symbol": "MSFT",
+    "analysis_timestamp_utc": "2025-09-19T10:20:24.633981+00:00",
+    "price_change_percent": 0.01,
+    "retrieved_headlines": [
+        "InvesTrust Sells 10,688 Shares of Microsoft Corporation $MSFT",
+        "Microsoft Corporation $MSFT Position Raised by Arvest Investments Inc.",
+        "Discipline Wealth Solutions LLC Increases Stock Holdings in Microsoft Corporation $MSFT"
+    ],
+    "ai_explanation": "Error: Could not generate explanation. Details: 404 models/gemini-pro-vision is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods."
+}
